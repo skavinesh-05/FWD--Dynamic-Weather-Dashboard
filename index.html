@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="navbar">
+    <header>
+      <h1>🌤 Weather Dashboard</h1>
+    </header>
+  </div>
+  <main>
+    <div class="controls">
+      <input id="search-input" type="text" placeholder="Enter city..." />
+      <button id="search-btn">Search</button>
+      <button id="locate-btn">📍 Use My Location</button>
+    </div>
+
+    <div class="units">
+      <button id="unit-c">°C</button>
+      <button id="unit-f">°F</button>
+    </div>
+
+    <p id="status"></p>
+    <section id="current">
+      <h2 id="location-name">—</h2>
+      <p id="temp-value">--</p>
+      <p id="temp-desc">—</p>
+    </section>
+
+    <section id="forecast">
+      <h3>5-Day Forecast</h3>
+      <div id="forecast-cards" class="forecast-grid"></div>
+    </section>
+  </main>
+
+  <script src="Weather.js"></script>
+</body>
+
+</html>
